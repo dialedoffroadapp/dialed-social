@@ -1,3 +1,7 @@
 out/**/preview_*.png
 __pycache__/
 *.pyc
+out/
+*.sql
+seed.json
+review.md
